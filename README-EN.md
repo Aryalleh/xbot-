@@ -25,14 +25,11 @@
 ### Table of Contents
 - [Introduction](#introduction)<br>
 - [Features](#features)<br>
-- [License](#license)<br>
 - [Installation](#installation) <br>
   - [Enabling SSL](#enabling-ssl)<br>
  
 ## Introduction <br>
-The XPanel Shopping Robot, known as XBot, provides users of XPanel with a Telegram bot for managing subscription sales. This panel is for commercial use and is provided with a license. <br>
-
-<b><a href="https://t.me/xpanel_bot" target="_blank">Obtain License</a></b>
+The XPanel Shopping Robot, known as XBot, provides users of XPanel with a Telegram bot for managing subscription sales.
 
 ## Features <br>
 :green_circle: Connect to XPanel (SSH direct, SSH dropbear, SSH tls, SSH websocket) <br>
@@ -76,9 +73,6 @@ https://github.com/MHSanaei/3x-ui <br>
 
 ## Telegram Channel:
 https://t.me/Xpanelssh
-
-## License
-The panel is provided for commercial use, and the license is issued on the domain. Changing the domain is also possible through the XBot Telegram bot.
 
 # Installation
 To install, simply enter the following command:<br>
